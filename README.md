@@ -9,9 +9,9 @@ do real work instead of demos.
 
 ## What I work on
 
-- **Distributed systems** — Java, Kotlin, Python; services supporting 1.2M+
-  properties, operational excellence lead for four production services held
-  to 99.9% availability
+- **Distributed systems** — Java · Kotlin · Python; services behind 1.2M+
+  properties, held to 99.9% availability — I lead operational excellence
+  across four production services
 - **Data pipelines** — Kafka, Spark, AWS; streaming and batch pipelines
   processing ~700GB of production data a day
 - **AI agent infrastructure** — MCP servers, agent tooling, and workflows
@@ -26,7 +26,7 @@ do real work instead of demos.
 
 ## Writing
 
-- _Blog post on the health-agent setup — link coming soon_
+- [Calorie apps charge for this. My AI agent does it by voice, into Notion, for free.](https://dev.to/abhinavthapper31/calorie-apps-charge-for-this-my-ai-agent-does-it-by-voice-into-notion-for-free-h1l) — dev.to
 
 ## Background
 
