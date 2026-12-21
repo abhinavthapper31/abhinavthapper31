@@ -34,4 +34,5 @@ Previously Birdeye and Tata 1mg.
 
 ## Elsewhere
 
-- LinkedIn: _add link_
+- Website: [abhinavthapper31.github.io](https://abhinavthapper31.github.io)
+- LinkedIn: [linkedin.com/in/abhinav-thapper](https://www.linkedin.com/in/abhinav-thapper/)
